@@ -217,3 +217,13 @@ A apostila (Tabela 5) lista **33 palavras reservadas** (e nas versões recentes 
 2. **Erro de digitação na Apostila no Operador Diferente (`!=`):** Na página 19, o texto da apostila escreveu `"=!"` em um tópico, mas na Figura 25 da mesma página está o código correto: **`!=`**. Em Python, escrever `=!` gera erro de sintaxe (`SyntaxError`).
 3. ** Afirmação da Apostila sobre Dicionários na Página 26:** Na página 26, a apostila escreveu: *"O dicionário é homogêneo, ou seja, seu valor pode ser alterado"*. **Atenção:** Tecnicamente, na Ciência da Computação, "poder ser alterado" significa **mutável** (e não homogêneo), e dicionários em Python são **heterogêneos** (como o próprio exemplo da apostila mostra: `"nome": "Eduardo"` é `str`, `"idade": 34` é `int` e `"altura": 1.70` é `float`). Porém, **para a prova da BRISA**, lembre-se tanto do conceito real quanto de como a apostila escreveu esse trecho!
 4. **Ordem no `PEMDAS`:** Multiplicação (`*`) e Divisão (`/`) têm a **mesma prioridade** entre si (resolve-se o que aparecer primeiro da esquerda para a direita). O mesmo vale para Adição (`+`) e Subtração (`-`).
+
+### Correções adicionais (revisão posterior)
+
+Estes itens corrigem trechos da apostila e também das seções acima.
+
+5. **Palavras reservadas:** `async` e `await` são reservadas desde o **Python 3.7** (não 3.8), totalizando 35. ([fonte](https://docs.python.org/3/whatsnew/3.7.html))
+6. **Datas:** a Máquina de Turing é de **1936** (não 1930); a linguagem C foi criada entre 1969 e 1973, principalmente em **1972**; a WWW foi inventada em **1989** e aberta ao público em 1991. ([C](https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html), [WWW](https://amturing.acm.org/award_winners/berners-lee_8087960.cfm))
+7. **`or` não é "ou exclusivo":** o exemplo das duas teclas na apostila descreve um XOR. Com `or`, `True or True` é `True`.
+8. **Tabela-verdade incompleta:** faltam `False and True` e `False and False` (ambos `False`), `False or True` (`True`) e `False or False` (`False`).
+9. **`float` não é "mais preciso":** ele é aproximado (`0.1 + 0.2 != 0.3`); `int` é exato.
