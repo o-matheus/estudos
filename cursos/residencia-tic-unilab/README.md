@@ -22,7 +22,7 @@ Repositório central de estudos, resumos revisados e códigos práticos da **Eta
 | **b** | **Lógica de Programação** | [`02-logica-de-programacao/`](./02-logica-de-programacao/) | Sim | `[x] 100%` |
 | **c** | **Programação Python** | [`03-programacao-python/`](./03-programacao-python/) | Sim | `[x] 100%` |
 | **d** | **Organização de Computadores** | [`04-organizacao-de-computadores/`](./04-organizacao-de-computadores/) | Sim | `[x] 100%` |
-| **e** | **Banco de Dados** | [`05-banco-de-dados/`](./05-banco-de-dados/) | Sim | `[ ] 0%` |
+| **e** | **Banco de Dados** | [`05-banco-de-dados/`](./05-banco-de-dados/) | Sim | `[x] 100%` |
 | **f** | **Empreendedorismo e Gerência de Projetos** | [`06-empreendedorismo-e-gerencia-de-projetos/`](./06-empreendedorismo-e-gerencia-de-projetos/) | Sim | `[x] 100%` |
 
 ---
@@ -33,11 +33,11 @@ Repositório central de estudos, resumos revisados e códigos práticos da **Eta
 | # | Curso | Diretório | Disponível no LMS? | Pontos Extras | Progresso |
 | :-: | :--- | :--- | :-: | :-: | :-: |
 | **g** | **Introdução a UI/UX** | [`07-introducao-a-ui-ux/`](./07-introducao-a-ui-ux/) | Sim | +2,5 pts | `[ ] 0%` |
-| **h** | **Introdução à Engenharia de Requisitos** | [`08-introducao-a-engenharia-de-requisitos/`](./08-introducao-a-engenharia-de-requisitos/) | Sim | +2,5 pts | `[ ] 0%` |
+| **h** | **Introdução à Engenharia de Requisitos** | [`08-introducao-a-engenharia-de-requisitos/`](./08-introducao-a-engenharia-de-requisitos/) | Sim | +2,5 pts | `[x] 100%` |
 | **i** | **Desenvolvimento de Aplicativos Mobile** | [`09-desenvolvimento-de-aplicativos-mobile/`](./09-desenvolvimento-de-aplicativos-mobile/) | Sim | +2,5 pts | `[ ] 0%` |
 | **j** | **BI & Big Data** | [`10-bi-e-big-data/`](./10-bi-e-big-data/) | *Aguardando* | +2,5 pts | `[ ] 0%` |
-| **k** | **Fundamento de IA e Modelos de Linguagem** *(Introdução ao IA)* | [`11-fundamento-de-ia-e-modelos-de-linguagem/`](./11-fundamento-de-ia-e-modelos-de-linguagem/) | Sim | +2,5 pts | `[ ] 0%` |
-| **l** | **Programando Aplicações com IA** | [`12-programando-aplicacoes-com-ia/`](./12-programando-aplicacoes-com-ia/) | *Aguardando* | +2,5 pts | `[ ] 0%` |
+| **k** | **Fundamento de IA e Modelos de Linguagem** *(Introdução ao IA)* | [`11-fundamento-de-ia-e-modelos-de-linguagem/`](./11-fundamento-de-ia-e-modelos-de-linguagem/) | Sim | +2,5 pts | `[x] 100%` |
+| **l** | **Programando Aplicações com IA** | [`12-programando-aplicacoes-com-ia/`](./12-programando-aplicacoes-com-ia/) | Sim | +2,5 pts | `[x] 100%` |
 | **m** | **Agentes de IA** | [`13-agentes-de-ia/`](./13-agentes-de-ia/) | *Aguardando* | +2,5 pts | `[ ] 0%` |
 | **n** | **Internet das Coisas** | [`14-internet-das-coisas/`](./14-internet-das-coisas/) | Sim | +2,5 pts | `[ ] 0%` |
 
