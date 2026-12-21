@@ -25,7 +25,7 @@ Estudos/
 | [Cursos](cursos/README.md) | [Residência TIC 16 (UNILAB)](cursos/residencia-tic-unilab/README.md) · [curso.dev Web](cursos/curso-dev-programacao-web/README.md) · [curso.dev IA](cursos/curso-dev-ia/README.md) |
 | [Faculdade](faculdade/README.md) | Períodos 01 a 05 |
 | [Concurso](concurso/README.md) | [2027 — Prefeitura de Boa Viagem (Programador – T.I.)](concurso/2027/prefeitura-boa-viagem/README.md) |
-| [Tópicos](topicos/README.md) | — |
+| [Tópicos](topicos/README.md) | [Metodologias Ágeis](topicos/metodologias-ageis/README.md) |
 | [Projetos](projetos/README.md) | [Ordum](projetos/ordum.md) · [Agência](projetos/agencia.md) · [Clone TabNews](projetos/clone-tabnews.md) |
 
 ## Onde colocar cada coisa?

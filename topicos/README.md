@@ -10,7 +10,7 @@ Use para:
 
 | Tema | Resumo |
 |---|---|
-| <!-- [Git](git/README.md) --> | |
+| [Metodologias Ágeis](metodologias-ageis/README.md) | Manifesto Ágil, Scrum e Kanban |
 
 Exemplos de temas: `git`, `sql`, `algoritmos`, `javascript`, `arquitetura-de-software`, `testes`, `carreira`.
 
