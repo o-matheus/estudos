@@ -151,6 +151,7 @@ Comparação montada a partir dos dois guias:
 
 ## Onde estudei isso
 
+- Resumo: [agilidade e o papel do agilista](resumo-agilista.md)
 - Curso: [Residência UNILAB 02 — Scrum](../../cursos/residencia-tic-unilab/02-logica-de-programacao/anotacoes/02-estruturas-poo-scrum.md)
 - Curso: [Residência UNILAB 06 — Gerenciamento de projetos ágeis](../../cursos/residencia-tic-unilab/06-empreendedorismo-e-gerencia-de-projetos/anotacoes/01-resumo-apostila-empreendedorismo.md)
 - Concurso: [Boa Viagem — Engenharia de Software](../../concurso/2027/prefeitura-boa-viagem/conteudo-base/engenharia-de-software.md)
